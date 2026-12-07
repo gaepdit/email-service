@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.6.0] - 2026-12-07
+
+- Added support for .NET 11.
+- Removed support for .NET 8 & 9.
+- (.NET 10 is still supported.)
+
 ## [1.5.2] - 2026-10-14
 
 - Updated dependencies.
@@ -66,3 +72,4 @@ _Initial release._
 [1.5.0]: https://github.com/gaepdit/email-service/releases/tag/v1.5.0
 [1.5.1]: https://github.com/gaepdit/email-service/releases/tag/v1.5.1
 [1.5.2]: https://github.com/gaepdit/email-service/releases/tag/v1.5.2
+[1.6.0]: https://github.com/gaepdit/email-service/releases/tag/v1.6.0
