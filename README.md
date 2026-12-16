@@ -21,15 +21,20 @@ The `IEmailService` interface provides a single method, `SendEmailAsync(Message 
 `Message`. Typical usage would look like this:
 
 ```csharp
-// Create the email message.
-var message = Message.Create(subject, recipientEmail, textBody, htmlBody, senderName, senderEmail, [ccRecipient]);
+// Create the email message
+var message = Message.Create(subject, recipient, textBody, htmlBody, senderName, senderEmail, [copyRecipients]);
 
-// Send the message.
+// Alternate overload for multiple recipients
+var message = Message.Create(subject, [recipients], textBody, htmlBody, senderName, senderEmail, [copyRecipients]);
+
+// Send the message
 await emailService.SendEmailAsync(message, token);
 ```
 
 Note: While the sender name and email must be defined separately, the recipients (and CC recipients) can be formatted as
 a string with both user and email, i.e., `"User Name <user.name@example.com>"`.
+
+Sender name and email are optional; if not defined here, the default values from the configuration file will be used.
 
 ## Configuration
 
